@@ -1,0 +1,10 @@
+{
+  "name":"بیرق معظم مجانین الحسین",
+  "short_name":"مجانین الحسین",
+  "start_url":".",
+  "display":"standalone",
+  "background_color":"#06131f",
+  "theme_color":"#06131f",
+  "lang":"fa",
+  "dir":"rtl"
+}
